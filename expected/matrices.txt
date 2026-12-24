@@ -1,0 +1,14 @@
+compared lift sets 1011
+deletion splits 587
+feasible basis hit patterns 1425
+largest successful presence list 2
+loss inequalities 1929
+matrices over GF(2) 43
+matrices over GF(3) 42
+matrices over GF(4) 42
+negative nonzero pool terms 962
+nontrivial augmentations 5
+strict first coefficient 353
+successful equal restrictions 19
+successful multi-presence lists 21
+PASS   selection, original histograms, and local greedy recovery

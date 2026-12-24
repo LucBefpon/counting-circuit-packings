@@ -1,0 +1,8 @@
+anchors with omissions 360
+anchors with several repeated directions 22
+graphs 744
+nonminimal pure pairs 88
+optimal anchors 1826
+recovered members 883
+two-hit terms on repeated pairs 612
+PASS   original coefficients, retained transform, and threshold recovery

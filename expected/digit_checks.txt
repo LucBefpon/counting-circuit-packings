@@ -1,0 +1,3 @@
+16 two-row relations, 2825 subspaces, 203 partitions and 225 partition pairs per relation
+Decoded histograms agree with the direct counts [(0, 1), (1, 4), (2, 6), (3, 4), (4, 1)]
+Signed floor counterexample reproduced

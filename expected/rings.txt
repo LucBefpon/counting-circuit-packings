@@ -1,0 +1,9 @@
+both pinned absent 22
+compared coefficients 37
+negative states 188
+permutation signs 1770
+shared pairs in two colours 528
+states with high-degree pins 149
+test graphs 10
+valid states 900
+PASS   block signs, centred modular lifts, orientations, weights, interpolation

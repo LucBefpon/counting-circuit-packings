@@ -1,0 +1,17 @@
+§6.1 q=2 d=1 g=3 n=7 b=2 s=|T|=|L|=1 rank_after=2 direct f1=11 top=1 residual=[1, 2, 1]
+§6.1 q=2 d=2 g=11 n=25 b=4 s=|T|=|L|=2 rank_after=4 direct f1=1163 top=1 residual=[1, 4, 6, 4, 1]
+§6.1 q=2 d=3 g=27 n=60 b=6 s=|T|=|L|=3 rank_after=6
+App.A q=2 d=2 g=9 n=20 b=4 s=|T|=|L|=2 rank_after=4 direct f1=201 top=1 residual=[1, 4, 6, 4, 1]
+§6.1 q=3 d=1 g=4 n=9 b=2 s=|T|=|L|=1 rank_after=2 direct f1=20 top=1 residual=[1, 2, 1]
+§6.1 q=3 d=2 g=25 n=54 b=4 s=|T|=|L|=2 rank_after=4
+§6.1 q=3 d=3 g=73 n=154 b=6 s=|T|=|L|=3 rank_after=6
+App.A q=3 d=2 g=9 n=20 b=4 s=|T|=|L|=2 rank_after=4 direct f1=201 top=1 residual=[1, 4, 6, 4, 1]
+§6.1 q=4 d=1 g=4 n=9 b=2 s=|T|=|L|=1 rank_after=2 direct f1=20 top=1 residual=[1, 2, 1]
+§6.1 q=4 d=2 g=33 n=71 b=4 s=|T|=|L|=2 rank_after=4
+§6.1 q=4 d=3 g=101 n=212 b=6 s=|T|=|L|=3 rank_after=6
+App.A q=4 d=2 g=9 n=20 b=4 s=|T|=|L|=2 rank_after=4 direct f1=201 top=1 residual=[1, 4, 6, 4, 1]
+§6.1 q=5 d=1 g=5 n=11 b=2 s=|T|=|L|=1 rank_after=2 direct f1=37 top=1 residual=[1, 2, 1]
+§6.1 q=5 d=2 g=56 n=118 b=4 s=|T|=|L|=2 rank_after=4
+§6.1 q=5 d=3 g=183 n=378 b=6 s=|T|=|L|=3 rank_after=6
+App.A q=5 d=2 g=9 n=20 b=4 s=|T|=|L|=2 rank_after=4
+Width-two, zero-deficit single-circuit example checked.

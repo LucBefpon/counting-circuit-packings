@@ -1,0 +1,34 @@
+stats = (root/pin buckets, indivisible buckets at some integer node, negative states, coincident roots, missed pinned pairs, pairs hit twice)
+empty a 0 stats (1, 0, 0, 0, 0, 0) quotient [1]
+empty a 1 stats (0, 0, 0, 0, 0, 0) quotient [0]
+empty a 2 stats (0, 0, 0, 0, 0, 0) quotient [0]
+empty f0..2 = 1 0 0
+loops a 0 stats (1, 0, 0, 0, 0, 0) quotient [1]
+loops a 1 stats (0, 0, 0, 0, 0, 0) quotient [0]
+loops a 2 stats (0, 0, 0, 0, 0, 0) quotient [0]
+loops f0..2 = 1 4 6
+path+1 a 0 stats (1, 0, 0, 0, 1, 0) quotient [1, 4, 6, 4, 1]
+path+1 a 1 stats (4, 0, 0, 0, 0, 0) quotient [16]
+path+1 a 2 stats (0, 0, 0, 0, 0, 0) quotient [0]
+path+1 f0..2 = 1 21 26
+path+2 a 0 stats (1, 0, 0, 0, 1, 0) quotient [1, 4, 6, 4, 1]
+path+2 a 1 stats (10, 2, 0, 0, 2, 0) quotient [33, 4, 6, 4, 1]
+path+2 a 2 stats (16, 0, 0, 16, 0, 16) quotient [16]
+path+2 f0..2 = 1 38 63
+path+4 a 0 stats (1, 0, 0, 0, 1, 0) quotient [1, 4, 6, 4, 1]
+path+4 a 1 stats (28, 12, 0, 0, 12, 0) quotient [70, 24, 36, 24, 6]
+path+4 a 2 stats (312, 24, 0, 312, 24, 96) quotient [291, 12, 18, 12, 3]
+path+4 f0..2 = 1 75 395
+two components a 0 stats (1, 0, 0, 0, 0, 0) quotient [1, 2, 1]
+two components a 1 stats (2, 0, 16, 0, 0, 0) quotient [4, 4]
+two components a 2 stats (2, 0, 0, 0, 0, 0) quotient [4]
+two components f0..2 = 1 6 9
+shared vertex a 0 stats (1, 0, 0, 0, 2, 0) quotient [1, 2, 1]
+shared vertex a 1 stats (8, 8, 0, 0, 8, 0) quotient [4, 4]
+shared vertex a 2 stats (32, 32, 0, 0, 0, 0) quotient [4]
+shared vertex f0..2 = 1 6 9
+K4 a 0 stats (1, 0, 0, 0, 0, 0) quotient [1]
+K4 a 1 stats (2, 0, 0, 0, 0, 0) quotient [7]
+K4 a 2 stats (0, 0, 0, 0, 0, 0) quotient [0]
+K4 f0..2 = 1 7 0
+permutation/block sign comparisons: 31287

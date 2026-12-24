@@ -1,0 +1,11 @@
+two-gate case 1 2 3 : 448 directed cycles
+two-gate case 1 -1 1 : 128 directed cycles
+two-gate case -1 2 2 : 192 directed cycles
+gate truth table OK, 77 directed Hamiltonian DFS comparisons
+chains: 2 5 triangle f1 1034
+chains: 2 5 square f1 1034
+chains: 3 6 triangle f1 262162
+chains: 3 6 square f1 262162
+chains: 6 3 triangle f1 14354
+chains: 6 3 square f1 14354
+4-node cubic interpolation exact, nodes [4096, 4104, 4224, 4232]

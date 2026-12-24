@@ -1,0 +1,6 @@
+direct position checks 9
+largest raw bit length 19496
+signed decodes 12
+simple dual and three-pair certificates 24
+weighted short field evaluations 12
+PASS   two digits over GF(2), GF(3), GF(4), and signed flows

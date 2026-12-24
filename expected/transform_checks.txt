@@ -1,0 +1,3 @@
+§3.1 direct vs capped masks, signed high-degree final weight: 108
+§3.4 abstract prefix/occurrence test: 95 list tuples, 54 choices, 6 realized list tuples
+§1 rank/size histograms equal, circuit counts by size: [(2, 1), (3, 6), (4, 5)] [(2, 1), (3, 6), (4, 6)]

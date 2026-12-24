@@ -1,0 +1,12 @@
+0 labels 1 basis systems
+1 labels 2 basis systems
+2 labels 5 basis systems
+3 labels 16 basis systems
+4 labels 68 basis systems
+5 labels 406 basis systems
+bases 1970
+matroids 499
+positive connectivity 3992
+splits 9175
+strict despite forcing 330
+PASS   rank boundary, first coefficient, leading coefficient, and cover size
